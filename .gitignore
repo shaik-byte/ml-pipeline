@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Ruff cache
+.ruff_cache/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Word temporary files
+~$*.docx
+~$*.xlsx
+~WRL*.tmp
+
+
+# Artifacts generated at runtime (candidates produce their own)
+artifacts/metrics_summary.csv
+artifacts/top_drivers.csv
+artifacts/predictions_*.csv
+artifacts/drift_report_*.csv
+
+

@@ -1,0 +1,236 @@
+{
+  "columns": {
+    "patient_id": {
+      "dtype": "object",
+      "role": "identifier",
+      "nullable": false
+    },
+    "event_timestamp": {
+      "dtype": "object",
+      "role": "timestamp",
+      "nullable": false
+    },
+    "days_supply": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "step_therapy_required_flag": {
+      "dtype": "int64",
+      "role": "feature",
+      "nullable": false
+    },
+    "historical_discontinuation_rate_12mo": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "label": {
+      "dtype": "float64",
+      "role": "target",
+      "nullable": false
+    },
+    "label_eligible": {
+      "dtype": "float64",
+      "role": "filter",
+      "nullable": false
+    },
+    "discontinued_within_60d": {
+      "dtype": "float64",
+      "role": "target",
+      "nullable": false
+    },
+    "cnt_pre_Appeal_Approved": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_Appeal_Denied": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_Appeal_Submitted": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_Benefits_Investigation_Started": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_PA_Approved": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_PA_Denied": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_PA_Submitted": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_Payer_Changed": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_Referral_Received": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_Refill_Rejected": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_Shipment_Released": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_Status_Changed": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_Support_Call": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_refill_requested": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_refill_rejected": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "gap_days_prev_ship": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "mean_days_between_events_pre": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "max_days_between_events_pre": {
+      "dtype": "float64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_payer_switch": {
+      "dtype": "int64",
+      "role": "feature",
+      "nullable": false
+    },
+    "n_unique_payers_pre": {
+      "dtype": "int64",
+      "role": "feature",
+      "nullable": false
+    },
+    "cnt_pre_site_switch": {
+      "dtype": "int64",
+      "role": "feature",
+      "nullable": false
+    },
+    "n_unique_sites_pre": {
+      "dtype": "int64",
+      "role": "feature",
+      "nullable": false
+    },
+    "patient_cost_share_level_Low": {
+      "dtype": "bool",
+      "role": "feature",
+      "nullable": false
+    },
+    "patient_cost_share_level_Medium": {
+      "dtype": "bool",
+      "role": "feature",
+      "nullable": false
+    },
+    "payer_channel_Government": {
+      "dtype": "bool",
+      "role": "feature",
+      "nullable": false
+    },
+    "payer_channel_Other": {
+      "dtype": "bool",
+      "role": "feature",
+      "nullable": false
+    },
+    "plan_type_bucket_Government Program-like": {
+      "dtype": "bool",
+      "role": "feature",
+      "nullable": false
+    },
+    "plan_type_bucket_Managed Medicaid-like": {
+      "dtype": "bool",
+      "role": "feature",
+      "nullable": false
+    },
+    "plan_type_bucket_Other Program-like": {
+      "dtype": "bool",
+      "role": "feature",
+      "nullable": false
+    },
+    "coverage_posture_segment_Exception-only": {
+      "dtype": "bool",
+      "role": "feature",
+      "nullable": false
+    },
+    "coverage_posture_segment_Restricted-lean": {
+      "dtype": "bool",
+      "role": "feature",
+      "nullable": false
+    }
+  },
+  "n_features": 34,
+  "feature_names": [
+    "days_supply",
+    "step_therapy_required_flag",
+    "historical_discontinuation_rate_12mo",
+    "cnt_pre_Appeal_Approved",
+    "cnt_pre_Appeal_Denied",
+    "cnt_pre_Appeal_Submitted",
+    "cnt_pre_Benefits_Investigation_Started",
+    "cnt_pre_PA_Approved",
+    "cnt_pre_PA_Denied",
+    "cnt_pre_PA_Submitted",
+    "cnt_pre_Payer_Changed",
+    "cnt_pre_Referral_Received",
+    "cnt_pre_Refill_Rejected",
+    "cnt_pre_Shipment_Released",
+    "cnt_pre_Status_Changed",
+    "cnt_pre_Support_Call",
+    "cnt_pre_refill_requested",
+    "cnt_pre_refill_rejected",
+    "gap_days_prev_ship",
+    "mean_days_between_events_pre",
+    "max_days_between_events_pre",
+    "cnt_pre_payer_switch",
+    "n_unique_payers_pre",
+    "cnt_pre_site_switch",
+    "n_unique_sites_pre",
+    "patient_cost_share_level_Low",
+    "patient_cost_share_level_Medium",
+    "payer_channel_Government",
+    "payer_channel_Other",
+    "plan_type_bucket_Government Program-like",
+    "plan_type_bucket_Managed Medicaid-like",
+    "plan_type_bucket_Other Program-like",
+    "coverage_posture_segment_Exception-only",
+    "coverage_posture_segment_Restricted-lean"
+  ]
+}
